@@ -1,8 +1,8 @@
 <script lang="ts">
-    import CrossOriginNotIsolated from "$lib/CrossOriginNotIsolated.svelte";
-    import Instructions from "$lib/Instructions.svelte";
-    import Primes from "$lib/Primes.svelte";
-    import TopBanner from "$lib/TopBanner.svelte";
+    import CrossOriginNotIsolated from "#lib/CrossOriginNotIsolated.svelte";
+    import Instructions from "#lib/Instructions.svelte";
+    import Primes from "#lib/Primes.svelte";
+    import TopBanner from "#lib/TopBanner.svelte";
     import { AsyncWorker } from "@wjfe/async-workers";
     import svelteLogo from "../assets/svelte.svg";
     import { exampleWorker } from "../workers/exampleWorker.js";
